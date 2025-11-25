@@ -1,0 +1,42 @@
+header: Pink
+  stamp:
+    sec: 1763441367
+    nanosec: 188382369
+  frame_id: map
+point:
+  x: -0.10998427122831345
+  y: -0.8154041171073914
+  z: -0.001373291015625
+---
+header: Blue
+  stamp:
+    sec: 1763441374
+    nanosec: 651301571
+  frame_id: map
+point:
+  x: -0.1455453485250473
+  y: -2.637085437774658
+  z: 0.002471923828125
+---
+header:Yellow
+  stamp:
+    sec: 1763441378
+    nanosec: 208722383
+  frame_id: map
+point:
+  x: 0.6919319033622742
+  y: -2.621722936630249
+  z: -0.001434326171875
+---
+header: Green
+  stamp:
+    sec: 1763441381
+    nanosec: 171019153
+  frame_id: map
+point:
+  x: 2.521989345550537
+  y: -0.10940234363079071
+  z: -0.001434326171875
+---
+^C(ROS_DOMAIN_ID=4) ubuntu@ubuntu:~/turtlebot3_ws$ 
+
